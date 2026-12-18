@@ -1,0 +1,118 @@
+Customer_ID,Recency,Frequency,Monetary,R_Score,F_Score,M_Score,RFM_Score,Customer_Segment,Final_Cluster,Segment_Name
+CUST_001,112,6,83950,2,5,5,255,Loyal Customers,3,Loyal High-Value Customers
+CUST_002,157,2,3200,1,1,1,111,Needs Attention,0,Inactive Customers
+CUST_003,55,2,5200,3,1,1,311,Regular Customers,2,Active Customers
+CUST_004,31,1,60000,4,1,4,414,Big Spenders,2,Active Customers
+CUST_005,120,4,83800,2,3,5,235,Big Spenders,3,Loyal High-Value Customers
+CUST_006,32,3,33400,4,2,3,423,New / Promising,2,Active Customers
+CUST_007,100,3,56200,2,2,4,224,Big Spenders,2,Active Customers
+CUST_008,25,6,35550,5,5,3,553,Loyal Customers,3,Loyal High-Value Customers
+CUST_009,63,5,9800,3,4,2,342,Regular Customers,2,Active Customers
+CUST_010,87,4,130800,2,3,5,235,Big Spenders,1,VIP High Spenders
+CUST_012,33,7,75600,4,5,5,455,Champions,3,Loyal High-Value Customers
+CUST_013,65,8,125300,3,5,5,355,Loyal Customers,3,Loyal High-Value Customers
+CUST_014,194,3,54000,1,2,4,124,Big Spenders,0,Inactive Customers
+CUST_015,57,2,55000,3,1,4,314,Big Spenders,2,Active Customers
+CUST_016,39,9,92000,4,5,5,455,Champions,3,Loyal High-Value Customers
+CUST_017,129,4,79050,2,3,5,235,Big Spenders,3,Loyal High-Value Customers
+CUST_018,60,4,3550,3,3,1,331,Regular Customers,2,Active Customers
+CUST_019,115,7,73800,2,5,4,254,Loyal Customers,3,Loyal High-Value Customers
+CUST_020,23,3,11200,5,2,2,522,New / Promising,2,Active Customers
+CUST_021,190,2,30600,1,1,3,113,Needs Attention,0,Inactive Customers
+CUST_022,270,2,37400,1,1,3,113,Needs Attention,0,Inactive Customers
+CUST_023,102,5,80800,2,4,5,245,Loyal Customers,3,Loyal High-Value Customers
+CUST_024,36,6,46450,4,5,4,454,Champions,3,Loyal High-Value Customers
+CUST_025,83,6,10400,3,5,2,352,Regular Customers,3,Loyal High-Value Customers
+CUST_026,27,3,60600,5,2,4,524,Big Spenders,2,Active Customers
+CUST_027,157,3,18800,1,2,2,122,Needs Attention,0,Inactive Customers
+CUST_028,55,2,70000,3,1,4,314,Big Spenders,2,Active Customers
+CUST_029,16,5,66200,5,4,4,544,Champions,3,Loyal High-Value Customers
+CUST_030,31,2,2100,5,1,1,511,New / Promising,2,Active Customers
+CUST_031,153,2,45600,2,1,4,214,Big Spenders,0,Inactive Customers
+CUST_032,16,4,31600,5,3,3,533,Regular Customers,2,Active Customers
+CUST_033,32,8,14950,4,5,2,452,Regular Customers,3,Loyal High-Value Customers
+CUST_034,126,2,11200,2,1,2,212,Needs Attention,2,Active Customers
+CUST_035,194,4,20000,1,3,2,132,At Risk,0,Inactive Customers
+CUST_036,18,6,7000,5,5,2,552,Regular Customers,3,Loyal High-Value Customers
+CUST_037,27,2,1600,5,1,1,511,New / Promising,2,Active Customers
+CUST_038,19,2,60000,5,1,4,514,Big Spenders,2,Active Customers
+CUST_039,217,5,8150,1,4,2,142,At Risk,0,Inactive Customers
+CUST_040,29,3,8400,5,2,2,522,New / Promising,2,Active Customers
+CUST_041,94,1,600,2,1,1,211,Needs Attention,2,Active Customers
+CUST_042,78,3,6200,3,2,2,322,Regular Customers,2,Active Customers
+CUST_043,276,3,21000,1,3,3,133,At Risk,0,Inactive Customers
+CUST_044,202,2,8800,1,1,2,112,Needs Attention,0,Inactive Customers
+CUST_045,35,4,8700,4,3,2,432,Regular Customers,2,Active Customers
+CUST_046,48,4,40200,4,4,3,443,Loyal Customers,2,Active Customers
+CUST_047,38,5,18350,4,4,2,442,Regular Customers,2,Active Customers
+CUST_048,279,1,1800,1,1,1,111,Needs Attention,0,Inactive Customers
+CUST_049,167,3,150400,1,3,5,135,Big Spenders,1,VIP High Spenders
+CUST_050,45,3,2400,4,3,1,431,Regular Customers,2,Active Customers
+CUST_051,16,3,18200,5,3,2,532,Regular Customers,2,Active Customers
+CUST_052,21,4,92000,5,4,5,545,Champions,3,Loyal High-Value Customers
+CUST_053,111,2,5400,2,1,1,211,Needs Attention,2,Active Customers
+CUST_054,48,4,85400,4,4,5,445,Champions,3,Loyal High-Value Customers
+CUST_055,17,3,18200,5,3,2,532,Regular Customers,2,Active Customers
+CUST_056,23,2,3600,5,1,1,511,New / Promising,2,Active Customers
+CUST_057,38,5,35750,4,4,3,443,Loyal Customers,3,Loyal High-Value Customers
+CUST_058,40,9,93100,4,5,5,455,Champions,3,Loyal High-Value Customers
+CUST_059,60,1,15000,3,1,2,312,Regular Customers,2,Active Customers
+CUST_060,46,4,2300,4,4,1,441,Regular Customers,2,Active Customers
+CUST_061,38,6,29200,4,5,3,453,Loyal Customers,3,Loyal High-Value Customers
+CUST_062,23,4,8400,5,4,2,542,Regular Customers,2,Active Customers
+CUST_063,94,6,100200,2,5,5,255,Loyal Customers,3,Loyal High-Value Customers
+CUST_064,176,2,64000,1,2,4,124,Big Spenders,0,Inactive Customers
+CUST_065,87,4,5600,2,4,1,241,At Risk,2,Active Customers
+CUST_066,65,3,50200,3,3,4,334,Big Spenders,2,Active Customers
+CUST_067,36,4,14200,4,4,2,442,Regular Customers,2,Active Customers
+CUST_068,304,1,1800,1,1,1,111,Needs Attention,0,Inactive Customers
+CUST_069,30,7,48650,5,5,4,554,Champions,3,Loyal High-Value Customers
+CUST_070,21,2,5600,5,2,2,522,New / Promising,2,Active Customers
+CUST_071,68,1,25000,3,1,3,313,Regular Customers,2,Active Customers
+CUST_072,162,2,45600,1,2,4,124,Big Spenders,0,Inactive Customers
+CUST_073,185,2,20800,1,2,3,123,Needs Attention,0,Inactive Customers
+CUST_074,76,4,37950,3,4,3,343,Loyal Customers,2,Active Customers
+CUST_075,97,4,82600,2,4,5,245,Loyal Customers,3,Loyal High-Value Customers
+CUST_076,29,2,1600,5,2,1,521,New / Promising,2,Active Customers
+CUST_077,54,2,2400,3,2,1,321,Regular Customers,2,Active Customers
+CUST_078,23,2,36200,5,2,3,523,New / Promising,2,Active Customers
+CUST_080,60,2,37400,3,2,3,323,Regular Customers,2,Active Customers
+CUST_081,51,1,2400,4,1,1,411,New / Promising,2,Active Customers
+CUST_082,173,2,4200,1,2,1,121,Needs Attention,0,Inactive Customers
+CUST_083,337,1,400,1,1,1,111,Needs Attention,0,Inactive Customers
+CUST_084,87,2,23200,2,2,3,223,Needs Attention,2,Active Customers
+CUST_085,84,4,13400,2,4,2,242,At Risk,2,Active Customers
+CUST_086,35,6,230800,4,5,5,455,Champions,1,VIP High Spenders
+CUST_087,43,6,60500,4,5,4,454,Champions,3,Loyal High-Value Customers
+CUST_089,81,5,171000,3,4,5,345,Loyal Customers,1,VIP High Spenders
+CUST_090,50,8,46950,4,5,4,454,Champions,3,Loyal High-Value Customers
+CUST_091,133,2,3400,2,2,1,221,Needs Attention,0,Inactive Customers
+CUST_092,57,7,79150,3,5,5,355,Loyal Customers,3,Loyal High-Value Customers
+CUST_093,197,3,3300,1,3,1,131,At Risk,0,Inactive Customers
+CUST_094,196,3,52400,1,3,4,134,Big Spenders,0,Inactive Customers
+CUST_095,56,4,39900,3,4,3,343,Loyal Customers,2,Active Customers
+CUST_096,46,6,75500,4,5,4,454,Champions,3,Loyal High-Value Customers
+CUST_097,116,1,4000,2,1,1,211,Needs Attention,2,Active Customers
+CUST_098,253,1,400,1,1,1,111,Needs Attention,0,Inactive Customers
+CUST_099,57,5,104900,3,4,5,345,Loyal Customers,3,Loyal High-Value Customers
+CUST_100,42,4,19500,4,4,2,442,Regular Customers,2,Active Customers
+CUST_101,133,6,52350,2,5,4,254,Loyal Customers,3,Loyal High-Value Customers
+CUST_102,57,2,6000,3,2,2,322,Regular Customers,2,Active Customers
+CUST_103,78,3,63000,3,3,4,334,Big Spenders,2,Active Customers
+CUST_104,146,3,41400,2,3,3,233,At Risk,0,Inactive Customers
+CUST_105,55,5,64450,3,4,4,344,Loyal Customers,3,Loyal High-Value Customers
+CUST_106,181,3,34400,1,3,3,133,At Risk,0,Inactive Customers
+CUST_107,62,2,28000,3,2,3,323,Regular Customers,2,Active Customers
+CUST_108,21,4,66200,5,4,4,544,Champions,3,Loyal High-Value Customers
+CUST_109,31,6,88850,5,5,5,555,Champions,3,Loyal High-Value Customers
+CUST_110,285,2,30300,1,2,3,123,Needs Attention,0,Inactive Customers
+CUST_111,32,3,79800,4,3,5,435,Big Spenders,2,Active Customers
+CUST_112,30,3,90600,5,3,5,535,Big Spenders,2,Active Customers
+CUST_113,22,5,101800,5,4,5,545,Champions,3,Loyal High-Value Customers
+CUST_114,27,5,82600,5,5,5,555,Champions,3,Loyal High-Value Customers
+CUST_115,99,3,4550,2,3,1,231,At Risk,2,Active Customers
+CUST_116,69,3,33750,3,3,3,333,Regular Customers,2,Active Customers
+CUST_117,137,6,35850,2,5,3,253,Loyal Customers,3,Loyal High-Value Customers
+CUST_118,205,6,163600,1,5,5,155,Loyal Customers,1,VIP High Spenders
+CUST_119,135,3,20600,2,3,3,233,At Risk,0,Inactive Customers
+CUST_120,300,2,1350,1,2,1,121,Needs Attention,0,Inactive Customers

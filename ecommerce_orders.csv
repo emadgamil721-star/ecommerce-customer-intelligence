@@ -1,0 +1,501 @@
+Order_ID,Customer_ID,Order_Date,Product,Quantity,Region,Payment_Method,Order_Status,Unit_Price,Revenue
+1001,CUST_063,2026-06-26,Monitor,3,Cairo,Card,Cancelled,5000,15000
+1002,CUST_085,2026-09-24,Headphones,4,Mansoura,Card,Completed,600,2400
+1003,CUST_032,2026-10-09,Phone Case,4,Mansoura,Cash,Completed,200,800
+1004,CUST_087,2026-03-04,Monitor,5,Cairo,Wallet,Completed,5000,25000
+1005,CUST_033,2026-08-05,Smart Watch,5,Alexandria,Card,Completed,1200,6000
+1006,CUST_067,2026-11-11,Keyboard,2,Alexandria,Card,Completed,800,1600
+1007,CUST_018,2026-10-10,Phone Case,2,Mansoura,Card,Completed,200,400
+1008,CUST_025,2026-06-26,Phone Case,1,Cairo,Card,Completed,200,200
+1009,CUST_106,2026-04-08,Monitor,5,Alexandria,Card,Completed,5000,25000
+1010,CUST_095,2026-04-15,Tablet,3,Cairo,Wallet,Completed,7000,21000
+1011,CUST_054,2026-04-09,Smart Watch,5,Cairo,Wallet,Completed,1200,6000
+1012,CUST_058,2026-11-07,Monitor,3,Cairo,Card,Completed,5000,15000
+1013,CUST_067,2026-01-06,Smart Watch,4,Tanta,Cash,Cancelled,1200,4800
+1014,CUST_104,2026-07-16,Smart Watch,5,Cairo,Wallet,Completed,1200,6000
+1015,CUST_046,2026-05-13,Keyboard,4,Tanta,Cash,Completed,800,3200
+1016,CUST_024,2026-09-16,Phone Case,2,Mansoura,Wallet,Completed,200,400
+1017,CUST_114,2026-01-23,Headphones,2,Alexandria,Card,Completed,600,1200
+1018,CUST_032,2026-02-22,Keyboard,1,Alexandria,Wallet,Completed,800,800
+1019,CUST_047,2026-06-14,Keyboard,5,Alexandria,Card,Returned,800,4000
+1020,CUST_086,2026-07-21,Smart Watch,4,Alexandria,Wallet,Completed,1200,4800
+1021,CUST_023,2026-03-24,USB Cable,3,Alexandria,Card,Completed,150,450
+1022,CUST_066,2026-05-25,Phone Case,2,Alexandria,Card,Completed,200,400
+1023,CUST_027,2026-03-26,Tablet,2,Alexandria,Card,Completed,7000,14000
+1024,CUST_106,2026-03-19,Keyboard,3,Mansoura,Card,Completed,800,2400
+1025,CUST_002,2026-01-01,Headphones,4,Cairo,Cash,Cancelled,600,2400
+1026,CUST_090,2026-02-20,USB Cable,4,Giza,Card,Returned,150,600
+1027,CUST_017,2026-06-22,USB Cable,5,Tanta,Cash,Completed,150,750
+1028,CUST_104,2026-07-24,Tablet,5,Giza,Cash,Completed,7000,35000
+1029,CUST_033,2026-09-17,Keyboard,1,Giza,Card,Completed,800,800
+1030,CUST_009,2026-10-15,Headphones,2,Cairo,Cash,Completed,600,1200
+1031,CUST_043,2026-02-03,Phone Case,5,Cairo,Wallet,Completed,200,1000
+1032,CUST_118,2026-04-05,Laptop,4,Cairo,Card,Completed,15000,60000
+1033,CUST_048,2026-03-13,Headphones,3,Alexandria,Cash,Completed,600,1800
+1034,CUST_039,2026-02-08,Tablet,4,Mansoura,Card,Returned,7000,28000
+1035,CUST_093,2026-06-03,USB Cable,2,Alexandria,Card,Completed,150,300
+1036,CUST_042,2026-09-07,Phone Case,4,Mansoura,Card,Completed,200,800
+1037,CUST_119,2026-06-11,Headphones,1,Mansoura,Cash,Completed,600,600
+1038,CUST_026,2026-04-28,Laptop,2,Giza,Wallet,Completed,15000,30000
+1039,CUST_099,2026-09-16,Laptop,3,Giza,Wallet,Completed,15000,45000
+1040,CUST_050,2026-11-02,Smart Watch,1,Mansoura,Cash,Completed,1200,1200
+1041,CUST_025,2026-09-25,Smart Watch,2,Mansoura,Card,Completed,1200,2400
+1042,CUST_024,2026-02-23,Monitor,3,Alexandria,Cash,Completed,5000,15000
+1043,CUST_013,2026-08-24,Tablet,1,Alexandria,Cash,Completed,7000,7000
+1044,CUST_060,2026-08-10,Keyboard,1,Giza,Cash,Completed,800,800
+1045,CUST_007,2026-09-08,Headphones,2,Cairo,Card,Completed,600,1200
+1046,CUST_057,2026-11-09,Headphones,5,Mansoura,Cash,Completed,600,3000
+1047,CUST_036,2026-04-22,Keyboard,1,Alexandria,Card,Completed,800,800
+1048,CUST_045,2026-09-12,Monitor,1,Giza,Cash,Cancelled,5000,5000
+1049,CUST_020,2026-10-30,USB Cable,3,Alexandria,Wallet,Completed,150,450
+1050,CUST_065,2026-07-26,USB Cable,4,Mansoura,Cash,Completed,150,600
+1051,CUST_008,2026-08-17,Monitor,2,Mansoura,Cash,Completed,5000,10000
+1052,CUST_110,2026-03-07,USB Cable,2,Tanta,Wallet,Completed,150,300
+1053,CUST_016,2026-03-16,Smart Watch,5,Cairo,Card,Completed,1200,6000
+1054,CUST_014,2026-04-13,Headphones,5,Tanta,Card,Completed,600,3000
+1055,CUST_076,2026-07-11,Monitor,2,Giza,Cash,Returned,5000,10000
+1056,CUST_115,2026-09-09,Headphones,5,Alexandria,Wallet,Completed,600,3000
+1057,CUST_087,2026-08-14,Keyboard,3,Giza,Card,Completed,800,2400
+1058,CUST_015,2026-10-21,Laptop,2,Mansoura,Cash,Completed,15000,30000
+1059,CUST_092,2026-11-02,Smart Watch,5,Tanta,Wallet,Cancelled,1200,6000
+1060,CUST_098,2026-04-08,Phone Case,2,Tanta,Card,Completed,200,400
+1061,CUST_066,2026-10-13,Smart Watch,4,Tanta,Card,Completed,1200,4800
+1062,CUST_032,2026-12-01,Monitor,1,Giza,Wallet,Completed,5000,5000
+1063,CUST_087,2026-11-04,Phone Case,2,Mansoura,Wallet,Completed,200,400
+1064,CUST_063,2026-09-06,Laptop,1,Alexandria,Wallet,Completed,15000,15000
+1065,CUST_086,2026-06-15,Monitor,5,Alexandria,Wallet,Completed,5000,25000
+1066,CUST_051,2026-12-01,Tablet,1,Giza,Cash,Completed,7000,7000
+1067,CUST_025,2026-01-30,Headphones,2,Tanta,Wallet,Completed,600,1200
+1068,CUST_058,2026-09-04,Laptop,4,Cairo,Card,Cancelled,15000,60000
+1069,CUST_063,2026-04-16,Headphones,5,Giza,Card,Completed,600,3000
+1070,CUST_062,2026-02-20,USB Cable,2,Giza,Cash,Completed,150,300
+1071,CUST_022,2026-03-22,Tablet,5,Mansoura,Card,Completed,7000,35000
+1072,CUST_058,2026-05-13,Tablet,3,Alexandria,Card,Completed,7000,21000
+1073,CUST_058,2026-10-12,Laptop,1,Giza,Wallet,Completed,15000,15000
+1074,CUST_086,2026-05-18,Tablet,3,Giza,Card,Completed,7000,21000
+1075,CUST_049,2026-07-03,Phone Case,2,Tanta,Cash,Completed,200,400
+1076,CUST_052,2026-11-26,Tablet,4,Tanta,Wallet,Completed,7000,28000
+1077,CUST_042,2026-09-30,Headphones,5,Cairo,Wallet,Completed,600,3000
+1078,CUST_070,2026-03-10,Headphones,1,Mansoura,Cash,Completed,600,600
+1079,CUST_015,2026-02-03,Monitor,5,Cairo,Wallet,Completed,5000,25000
+1080,CUST_054,2026-09-19,Headphones,2,Tanta,Wallet,Completed,600,1200
+1081,CUST_107,2026-02-22,Monitor,5,Alexandria,Cash,Completed,5000,25000
+1082,CUST_060,2026-07-24,Headphones,1,Tanta,Wallet,Completed,600,600
+1083,CUST_101,2026-05-06,Phone Case,2,Mansoura,Cash,Completed,200,400
+1084,CUST_097,2026-08-23,Keyboard,5,Tanta,Cash,Completed,800,4000
+1085,CUST_008,2026-02-12,Monitor,4,Mansoura,Card,Completed,5000,20000
+1086,CUST_053,2026-08-28,Smart Watch,2,Mansoura,Card,Completed,1200,2400
+1087,CUST_060,2026-04-21,USB Cable,2,Mansoura,Wallet,Completed,150,300
+1088,CUST_108,2026-09-06,Laptop,4,Mansoura,Wallet,Completed,15000,60000
+1089,CUST_108,2026-05-31,Headphones,3,Mansoura,Cash,Completed,600,1800
+1090,CUST_005,2026-07-02,Tablet,1,Alexandria,Wallet,Completed,7000,7000
+1091,CUST_103,2026-04-05,Keyboard,3,Cairo,Cash,Completed,800,2400
+1092,CUST_068,2026-01-08,Headphones,5,Giza,Cash,Cancelled,600,3000
+1093,CUST_006,2026-07-03,Tablet,4,Cairo,Wallet,Completed,7000,28000
+1094,CUST_109,2026-10-08,USB Cable,3,Mansoura,Cash,Completed,150,450
+1095,CUST_096,2026-07-14,USB Cable,2,Alexandria,Card,Completed,150,300
+1096,CUST_116,2026-07-14,USB Cable,5,Tanta,Wallet,Completed,150,750
+1097,CUST_094,2026-06-04,Tablet,5,Alexandria,Card,Completed,7000,35000
+1098,CUST_047,2026-04-03,Headphones,3,Mansoura,Wallet,Completed,600,1800
+1099,CUST_099,2026-06-09,USB Cable,3,Alexandria,Cash,Cancelled,150,450
+1100,CUST_055,2026-03-02,Phone Case,4,Alexandria,Wallet,Completed,200,800
+1101,CUST_040,2026-05-02,Monitor,1,Mansoura,Card,Completed,5000,5000
+1102,CUST_052,2026-02-20,Tablet,3,Alexandria,Cash,Completed,7000,21000
+1103,CUST_016,2026-10-04,Tablet,3,Giza,Wallet,Completed,7000,21000
+1104,CUST_013,2026-01-05,Headphones,2,Giza,Wallet,Completed,600,1200
+1105,CUST_114,2026-04-02,Tablet,5,Alexandria,Wallet,Completed,7000,35000
+1106,CUST_106,2026-06-19,Tablet,1,Tanta,Card,Completed,7000,7000
+1107,CUST_030,2026-11-13,USB Cable,2,Mansoura,Card,Completed,150,300
+1108,CUST_019,2026-01-22,Headphones,4,Giza,Wallet,Completed,600,2400
+1109,CUST_017,2026-11-22,USB Cable,4,Tanta,Cash,Returned,150,600
+1110,CUST_120,2026-01-01,Monitor,3,Alexandria,Cash,Cancelled,5000,15000
+1111,CUST_063,2026-05-13,Keyboard,3,Tanta,Card,Completed,800,2400
+1112,CUST_019,2026-08-21,Monitor,4,Cairo,Cash,Completed,5000,20000
+1113,CUST_092,2026-01-12,Keyboard,3,Giza,Card,Completed,800,2400
+1114,CUST_058,2026-02-15,USB Cable,1,Alexandria,Wallet,Returned,150,150
+1115,CUST_055,2026-02-03,Monitor,3,Mansoura,Card,Completed,5000,15000
+1116,CUST_090,2026-03-19,Headphones,5,Alexandria,Card,Completed,600,3000
+1117,CUST_101,2026-08-06,Laptop,3,Mansoura,Wallet,Completed,15000,45000
+1118,CUST_090,2026-10-28,USB Cable,2,Alexandria,Cash,Completed,150,300
+1119,CUST_117,2026-03-14,Keyboard,1,Tanta,Card,Returned,800,800
+1120,CUST_062,2026-10-09,Phone Case,2,Tanta,Card,Returned,200,400
+1121,CUST_023,2026-09-06,Keyboard,2,Tanta,Wallet,Completed,800,1600
+1122,CUST_009,2026-02-16,Phone Case,5,Cairo,Cash,Completed,200,1000
+1123,CUST_012,2026-05-01,Tablet,1,Mansoura,Card,Completed,7000,7000
+1124,CUST_117,2026-08-02,Monitor,1,Tanta,Wallet,Completed,5000,5000
+1125,CUST_001,2026-08-27,Phone Case,1,Cairo,Card,Completed,200,200
+1126,CUST_058,2026-02-25,Keyboard,1,Mansoura,Wallet,Completed,800,800
+1127,CUST_001,2026-04-17,Tablet,1,Alexandria,Cash,Completed,7000,7000
+1128,CUST_111,2026-11-15,Laptop,5,Cairo,Cash,Completed,15000,75000
+1129,CUST_034,2026-02-17,Headphones,3,Giza,Cash,Returned,600,1800
+1130,CUST_096,2026-03-02,Headphones,2,Cairo,Cash,Completed,600,1200
+1131,CUST_118,2026-01-26,Headphones,1,Cairo,Card,Completed,600,600
+1132,CUST_048,2026-10-19,Phone Case,3,Mansoura,Card,Cancelled,200,600
+1133,CUST_089,2026-09-14,Laptop,3,Alexandria,Cash,Completed,15000,45000
+1134,CUST_104,2026-01-08,Phone Case,2,Giza,Cash,Completed,200,400
+1135,CUST_109,2026-04-23,Monitor,5,Tanta,Cash,Returned,5000,25000
+1136,CUST_117,2026-09-10,Phone Case,4,Tanta,Card,Cancelled,200,800
+1137,CUST_001,2026-06-29,Laptop,4,Cairo,Cash,Completed,15000,60000
+1138,CUST_016,2026-07-26,Laptop,3,Mansoura,Cash,Completed,15000,45000
+1139,CUST_061,2026-10-30,Monitor,2,Mansoura,Cash,Completed,5000,10000
+1140,CUST_103,2026-05-07,Laptop,4,Tanta,Wallet,Completed,15000,60000
+1141,CUST_064,2026-02-25,Keyboard,3,Giza,Cash,Cancelled,800,2400
+1142,CUST_063,2026-08-02,Laptop,5,Alexandria,Wallet,Completed,15000,75000
+1143,CUST_069,2026-01-14,Headphones,4,Giza,Wallet,Completed,600,2400
+1144,CUST_022,2026-01-28,Keyboard,3,Alexandria,Cash,Completed,800,2400
+1145,CUST_093,2026-03-19,Keyboard,3,Tanta,Wallet,Completed,800,2400
+1146,CUST_119,2026-08-04,Monitor,1,Alexandria,Cash,Completed,5000,5000
+1147,CUST_067,2026-06-03,Smart Watch,5,Mansoura,Card,Completed,1200,6000
+1148,CUST_076,2026-01-14,Smart Watch,1,Cairo,Card,Cancelled,1200,1200
+1149,CUST_026,2026-07-06,Laptop,2,Cairo,Card,Completed,15000,30000
+1150,CUST_016,2026-11-08,Keyboard,1,Tanta,Card,Completed,800,800
+1151,CUST_051,2026-01-07,Smart Watch,1,Mansoura,Wallet,Completed,1200,1200
+1152,CUST_101,2026-01-03,Smart Watch,4,Giza,Cash,Completed,1200,4800
+1153,CUST_086,2026-04-21,Laptop,3,Mansoura,Cash,Completed,15000,45000
+1154,CUST_057,2026-08-26,Smart Watch,5,Cairo,Cash,Completed,1200,6000
+1155,CUST_029,2026-08-27,Phone Case,1,Cairo,Card,Completed,200,200
+1156,CUST_078,2026-10-01,Tablet,5,Mansoura,Card,Completed,7000,35000
+1157,CUST_092,2026-10-21,Monitor,1,Mansoura,Cash,Completed,5000,5000
+1158,CUST_069,2026-08-15,Tablet,2,Cairo,Card,Completed,7000,14000
+1159,CUST_047,2026-01-15,Laptop,1,Giza,Cash,Completed,15000,15000
+1160,CUST_113,2026-07-11,Headphones,4,Tanta,Cash,Completed,600,2400
+1161,CUST_094,2026-04-29,Monitor,3,Tanta,Cash,Completed,5000,15000
+1162,CUST_110,2026-01-28,Laptop,2,Mansoura,Cash,Completed,15000,30000
+1163,CUST_062,2026-07-21,Keyboard,1,Tanta,Cash,Completed,800,800
+1164,CUST_116,2026-02-08,Headphones,5,Cairo,Cash,Completed,600,3000
+1165,CUST_069,2026-09-30,Tablet,2,Cairo,Cash,Completed,7000,14000
+1166,CUST_076,2026-08-19,Laptop,2,Mansoura,Card,Returned,15000,30000
+1167,CUST_016,2026-03-27,Keyboard,1,Mansoura,Cash,Completed,800,800
+1168,CUST_090,2026-05-06,Monitor,2,Mansoura,Cash,Completed,5000,10000
+1169,CUST_090,2026-10-27,Monitor,5,Giza,Card,Completed,5000,25000
+1170,CUST_048,2026-01-25,USB Cable,2,Tanta,Card,Cancelled,150,300
+1171,CUST_085,2026-05-25,Keyboard,5,Mansoura,Card,Completed,800,4000
+1172,CUST_039,2026-01-13,Phone Case,1,Alexandria,Cash,Completed,200,200
+1173,CUST_100,2026-07-31,Smart Watch,3,Alexandria,Wallet,Completed,1200,3600
+1174,CUST_033,2026-01-25,Headphones,2,Cairo,Wallet,Completed,600,1200
+1175,CUST_094,2026-03-09,Keyboard,3,Tanta,Card,Completed,800,2400
+1176,CUST_101,2026-03-08,USB Cable,5,Mansoura,Wallet,Completed,150,750
+1177,CUST_023,2026-08-21,Smart Watch,2,Alexandria,Card,Cancelled,1200,2400
+1178,CUST_010,2026-04-19,Smart Watch,4,Tanta,Cash,Completed,1200,4800
+1179,CUST_118,2026-05-26,Laptop,3,Cairo,Wallet,Completed,15000,45000
+1180,CUST_069,2026-04-21,Smart Watch,2,Giza,Cash,Completed,1200,2400
+1181,CUST_100,2026-08-16,Phone Case,3,Tanta,Wallet,Cancelled,200,600
+1182,CUST_034,2026-04-21,Monitor,2,Tanta,Cash,Completed,5000,10000
+1183,CUST_052,2026-02-03,USB Cable,1,Giza,Wallet,Cancelled,150,150
+1184,CUST_095,2026-04-21,Smart Watch,3,Tanta,Cash,Completed,1200,3600
+1185,CUST_010,2026-09-21,Laptop,4,Cairo,Cash,Completed,15000,60000
+1186,CUST_019,2026-08-24,Phone Case,4,Cairo,Wallet,Completed,200,800
+1187,CUST_058,2026-03-24,Tablet,5,Giza,Cash,Completed,7000,35000
+1188,CUST_096,2026-02-11,Monitor,2,Mansoura,Cash,Completed,5000,10000
+1189,CUST_001,2026-04-11,Monitor,3,Alexandria,Cash,Completed,5000,15000
+1190,CUST_120,2026-01-06,USB Cable,5,Mansoura,Wallet,Completed,150,750
+1191,CUST_069,2026-06-29,Monitor,3,Tanta,Wallet,Completed,5000,15000
+1192,CUST_109,2026-10-09,Smart Watch,2,Alexandria,Cash,Completed,1200,2400
+1193,CUST_004,2026-11-16,Laptop,4,Giza,Cash,Completed,15000,60000
+1194,CUST_016,2026-08-14,Monitor,1,Giza,Wallet,Completed,5000,5000
+1195,CUST_024,2026-11-11,Monitor,4,Alexandria,Wallet,Completed,5000,20000
+1196,CUST_080,2026-08-17,Tablet,5,Cairo,Cash,Completed,7000,35000
+1197,CUST_119,2026-10-16,Tablet,1,Alexandria,Cash,Returned,7000,7000
+1198,CUST_002,2026-05-30,Headphones,5,Tanta,Cash,Completed,600,3000
+1199,CUST_113,2026-10-04,Phone Case,2,Cairo,Card,Completed,200,400
+1200,CUST_092,2026-07-17,Smart Watch,1,Giza,Wallet,Returned,1200,1200
+1201,CUST_032,2026-03-11,Monitor,5,Alexandria,Card,Completed,5000,25000
+1202,CUST_091,2026-04-22,Keyboard,2,Mansoura,Wallet,Completed,800,1600
+1203,CUST_084,2026-01-04,Monitor,4,Mansoura,Wallet,Completed,5000,20000
+1204,CUST_024,2026-11-27,Laptop,2,Tanta,Wallet,Returned,15000,30000
+1205,CUST_012,2026-11-14,Headphones,3,Mansoura,Wallet,Completed,600,1800
+1206,CUST_050,2026-04-05,Phone Case,2,Alexandria,Wallet,Completed,200,400
+1207,CUST_035,2026-06-01,Keyboard,2,Alexandria,Wallet,Completed,800,1600
+1208,CUST_033,2026-11-07,Headphones,3,Mansoura,Wallet,Completed,600,1800
+1209,CUST_033,2026-05-17,USB Cable,5,Alexandria,Card,Completed,150,750
+1210,CUST_061,2026-09-04,Phone Case,5,Tanta,Cash,Completed,200,1000
+1211,CUST_051,2026-08-31,Monitor,2,Cairo,Cash,Completed,5000,10000
+1212,CUST_043,2026-01-31,Monitor,3,Tanta,Card,Completed,5000,15000
+1213,CUST_101,2026-02-09,Phone Case,3,Tanta,Card,Completed,200,600
+1214,CUST_012,2026-08-17,Monitor,4,Alexandria,Card,Completed,5000,20000
+1215,CUST_067,2026-02-05,Smart Watch,5,Cairo,Card,Completed,1200,6000
+1216,CUST_065,2026-08-11,Phone Case,1,Alexandria,Wallet,Completed,200,200
+1217,CUST_033,2026-01-06,Headphones,5,Giza,Cash,Completed,600,3000
+1218,CUST_040,2026-11-18,Phone Case,5,Alexandria,Wallet,Completed,200,1000
+1219,CUST_074,2026-08-08,Keyboard,4,Alexandria,Cash,Completed,800,3200
+1220,CUST_043,2026-03-16,Monitor,1,Alexandria,Cash,Completed,5000,5000
+1221,CUST_044,2026-01-04,Smart Watch,4,Cairo,Card,Completed,1200,4800
+1222,CUST_029,2026-12-01,Smart Watch,1,Alexandria,Wallet,Completed,1200,1200
+1223,CUST_013,2026-05-14,USB Cable,2,Cairo,Card,Completed,150,300
+1224,CUST_012,2026-04-28,Headphones,1,Mansoura,Wallet,Cancelled,600,600
+1225,CUST_095,2026-04-04,Tablet,4,Giza,Cash,Cancelled,7000,28000
+1226,CUST_046,2026-03-03,Tablet,5,Cairo,Card,Completed,7000,35000
+1227,CUST_002,2026-07-13,Phone Case,1,Mansoura,Card,Completed,200,200
+1228,CUST_115,2026-12-01,USB Cable,1,Cairo,Cash,Returned,150,150
+1229,CUST_114,2026-07-22,Laptop,3,Cairo,Cash,Completed,15000,45000
+1230,CUST_035,2026-01-26,Phone Case,5,Giza,Cash,Completed,200,1000
+1231,CUST_087,2026-06-22,USB Cable,2,Tanta,Card,Completed,150,300
+1232,CUST_081,2026-10-27,Headphones,4,Tanta,Wallet,Completed,600,2400
+1233,CUST_090,2026-05-13,Headphones,2,Cairo,Card,Completed,600,1200
+1234,CUST_008,2026-11-22,Headphones,5,Alexandria,Wallet,Completed,600,3000
+1235,CUST_093,2026-04-28,Headphones,1,Mansoura,Card,Completed,600,600
+1236,CUST_026,2026-11-20,Headphones,1,Alexandria,Card,Completed,600,600
+1237,CUST_074,2026-10-02,USB Cable,5,Alexandria,Cash,Completed,150,750
+1238,CUST_090,2026-07-31,USB Cable,1,Cairo,Wallet,Completed,150,150
+1239,CUST_034,2026-08-13,Smart Watch,1,Cairo,Card,Completed,1200,1200
+1240,CUST_115,2026-01-20,Keyboard,1,Cairo,Card,Completed,800,800
+1241,CUST_105,2026-04-23,Tablet,4,Cairo,Cash,Completed,7000,28000
+1242,CUST_007,2026-05-20,Monitor,4,Tanta,Cash,Completed,5000,20000
+1243,CUST_068,2026-02-16,Headphones,3,Cairo,Wallet,Completed,600,1800
+1244,CUST_058,2026-01-01,Laptop,2,Tanta,Card,Cancelled,15000,30000
+1245,CUST_117,2026-03-31,Monitor,5,Tanta,Wallet,Completed,5000,25000
+1246,CUST_114,2026-05-22,USB Cable,5,Cairo,Card,Returned,150,750
+1247,CUST_109,2026-11-16,Laptop,5,Giza,Wallet,Completed,15000,75000
+1248,CUST_075,2026-02-07,Laptop,3,Mansoura,Cash,Completed,15000,45000
+1249,CUST_029,2026-10-20,Laptop,4,Alexandria,Card,Completed,15000,60000
+1250,CUST_120,2026-05-19,Smart Watch,3,Tanta,Wallet,Cancelled,1200,3600
+1251,CUST_036,2026-11-29,USB Cable,5,Mansoura,Cash,Completed,150,750
+1252,CUST_089,2026-09-16,Laptop,2,Giza,Cash,Completed,15000,30000
+1253,CUST_021,2026-06-10,Headphones,1,Alexandria,Wallet,Completed,600,600
+1254,CUST_036,2026-06-27,Phone Case,4,Alexandria,Card,Completed,200,800
+1255,CUST_010,2026-01-10,Laptop,4,Tanta,Card,Completed,15000,60000
+1256,CUST_101,2026-09-18,Smart Watch,3,Cairo,Cash,Cancelled,1200,3600
+1257,CUST_073,2026-05-18,Monitor,4,Giza,Card,Completed,5000,20000
+1258,CUST_024,2026-06-21,USB Cable,5,Tanta,Card,Completed,150,750
+1259,CUST_064,2026-01-13,Keyboard,5,Giza,Card,Completed,800,4000
+1260,CUST_099,2026-06-17,Smart Watch,3,Cairo,Cash,Completed,1200,3600
+1261,CUST_049,2026-05-10,Laptop,5,Cairo,Wallet,Completed,15000,75000
+1262,CUST_099,2026-03-25,USB Cable,2,Tanta,Card,Completed,150,300
+1263,CUST_112,2026-11-17,Phone Case,3,Cairo,Cash,Completed,200,600
+1264,CUST_036,2026-11-15,Laptop,2,Mansoura,Cash,Returned,15000,30000
+1265,CUST_082,2026-04-11,Smart Watch,1,Alexandria,Wallet,Completed,1200,1200
+1266,CUST_113,2026-11-25,Tablet,2,Tanta,Card,Completed,7000,14000
+1267,CUST_103,2026-09-30,Headphones,1,Giza,Card,Completed,600,600
+1268,CUST_096,2026-09-22,Keyboard,1,Mansoura,Wallet,Returned,800,800
+1269,CUST_024,2026-02-07,Monitor,2,Tanta,Wallet,Completed,5000,10000
+1270,CUST_023,2026-04-04,Smart Watch,3,Cairo,Cash,Completed,1200,3600
+1271,CUST_062,2026-04-05,USB Cable,5,Cairo,Cash,Cancelled,150,750
+1272,CUST_096,2026-11-01,Keyboard,5,Cairo,Wallet,Completed,800,4000
+1273,CUST_037,2026-03-10,Keyboard,1,Cairo,Card,Completed,800,800
+1274,CUST_012,2026-11-14,Keyboard,1,Giza,Cash,Completed,800,800
+1275,CUST_113,2026-08-24,Laptop,3,Mansoura,Cash,Cancelled,15000,45000
+1276,CUST_055,2026-11-30,Headphones,4,Alexandria,Card,Completed,600,2400
+1277,CUST_013,2026-05-17,Laptop,2,Giza,Cash,Completed,15000,30000
+1278,CUST_023,2026-03-17,USB Cable,1,Giza,Card,Completed,150,150
+1279,CUST_089,2026-02-04,Laptop,5,Alexandria,Card,Completed,15000,75000
+1280,CUST_099,2026-01-01,Tablet,3,Alexandria,Card,Completed,7000,21000
+1281,CUST_105,2026-10-23,Headphones,2,Cairo,Wallet,Completed,600,1200
+1282,CUST_030,2026-11-16,Headphones,3,Giza,Wallet,Completed,600,1800
+1283,CUST_017,2026-03-01,USB Cable,2,Tanta,Wallet,Completed,150,300
+1284,CUST_113,2026-11-16,Monitor,2,Alexandria,Card,Completed,5000,10000
+1285,CUST_062,2026-11-24,Tablet,1,Alexandria,Card,Completed,7000,7000
+1286,CUST_084,2026-09-24,Smart Watch,3,Mansoura,Wallet,Cancelled,1200,3600
+1287,CUST_112,2026-08-17,Laptop,3,Tanta,Cash,Completed,15000,45000
+1288,CUST_089,2026-09-27,Phone Case,5,Tanta,Card,Completed,200,1000
+1289,CUST_086,2026-11-12,Laptop,5,Alexandria,Cash,Completed,15000,75000
+1290,CUST_013,2026-10-13,Keyboard,1,Cairo,Cash,Completed,800,800
+1291,CUST_059,2026-10-18,Laptop,1,Mansoura,Card,Completed,15000,15000
+1292,CUST_019,2026-08-01,Smart Watch,4,Tanta,Card,Completed,1200,4800
+1293,CUST_049,2026-06-14,Laptop,5,Alexandria,Cash,Completed,15000,75000
+1294,CUST_100,2026-01-05,Tablet,2,Tanta,Cash,Completed,7000,14000
+1295,CUST_012,2026-03-19,Tablet,3,Mansoura,Wallet,Completed,7000,21000
+1296,CUST_061,2026-03-03,Headphones,1,Mansoura,Wallet,Completed,600,600
+1297,CUST_105,2026-05-12,USB Cable,3,Giza,Card,Completed,150,450
+1298,CUST_019,2026-03-30,Monitor,3,Alexandria,Wallet,Completed,5000,15000
+1299,CUST_076,2026-08-25,Phone Case,4,Mansoura,Wallet,Completed,200,800
+1300,CUST_009,2026-02-11,Keyboard,5,Giza,Wallet,Completed,800,4000
+1301,CUST_071,2026-03-30,Laptop,1,Giza,Wallet,Cancelled,15000,15000
+1302,CUST_028,2026-10-23,Laptop,3,Tanta,Cash,Completed,15000,45000
+1303,CUST_078,2026-11-24,Smart Watch,1,Tanta,Card,Completed,1200,1200
+1304,CUST_095,2026-10-22,USB Cable,2,Giza,Wallet,Completed,150,300
+1305,CUST_052,2026-04-14,Tablet,4,Tanta,Cash,Completed,7000,28000
+1306,CUST_083,2026-01-14,Phone Case,2,Mansoura,Cash,Completed,200,400
+1307,CUST_111,2026-10-15,Headphones,1,Cairo,Cash,Cancelled,600,600
+1308,CUST_016,2026-06-28,Tablet,1,Mansoura,Wallet,Completed,7000,7000
+1309,CUST_117,2026-05-05,Keyboard,5,Giza,Wallet,Completed,800,4000
+1310,CUST_069,2026-01-23,USB Cable,3,Giza,Card,Completed,150,450
+1311,CUST_099,2026-03-04,Keyboard,3,Mansoura,Wallet,Cancelled,800,2400
+1312,CUST_012,2026-05-23,Monitor,2,Tanta,Wallet,Completed,5000,10000
+1313,CUST_025,2026-06-02,Headphones,4,Tanta,Cash,Completed,600,2400
+1314,CUST_052,2026-05-25,Monitor,3,Giza,Card,Completed,5000,15000
+1315,CUST_085,2026-08-13,Smart Watch,5,Alexandria,Wallet,Completed,1200,6000
+1316,CUST_100,2026-11-05,Keyboard,2,Tanta,Wallet,Completed,800,1600
+1317,CUST_053,2026-04-14,Smart Watch,2,Mansoura,Cash,Returned,1200,2400
+1318,CUST_023,2026-04-14,Laptop,5,Tanta,Cash,Completed,15000,75000
+1319,CUST_016,2026-02-08,Monitor,4,Mansoura,Wallet,Cancelled,5000,20000
+1320,CUST_057,2026-07-17,USB Cable,5,Giza,Card,Completed,150,750
+1321,CUST_039,2026-05-14,Keyboard,4,Tanta,Card,Completed,800,3200
+1322,CUST_109,2026-03-08,Phone Case,5,Mansoura,Cash,Completed,200,1000
+1323,CUST_053,2026-06-28,Headphones,5,Giza,Cash,Completed,600,3000
+1324,CUST_042,2026-02-11,Tablet,1,Alexandria,Wallet,Cancelled,7000,7000
+1325,CUST_058,2026-01-15,USB Cable,2,Mansoura,Cash,Completed,150,300
+1326,CUST_039,2026-04-21,USB Cable,5,Alexandria,Wallet,Completed,150,750
+1327,CUST_014,2026-06-06,Smart Watch,5,Alexandria,Card,Completed,1200,6000
+1328,CUST_095,2026-10-16,Monitor,3,Cairo,Card,Completed,5000,15000
+1329,CUST_005,2026-08-19,Keyboard,2,Tanta,Wallet,Completed,800,1600
+1330,CUST_035,2026-06-06,Keyboard,3,Mansoura,Cash,Completed,800,2400
+1331,CUST_087,2026-02-07,Laptop,2,Alexandria,Card,Completed,15000,30000
+1332,CUST_093,2026-04-07,Laptop,3,Cairo,Cash,Cancelled,15000,45000
+1333,CUST_107,2026-10-16,Headphones,5,Giza,Card,Completed,600,3000
+1334,CUST_075,2026-09-11,Smart Watch,5,Mansoura,Wallet,Completed,1200,6000
+1335,CUST_018,2026-07-15,USB Cable,1,Alexandria,Wallet,Completed,150,150
+1336,CUST_111,2026-03-27,Keyboard,3,Tanta,Wallet,Completed,800,2400
+1337,CUST_076,2026-11-18,Phone Case,4,Cairo,Card,Completed,200,800
+1338,CUST_009,2026-01-10,Smart Watch,1,Alexandria,Cash,Completed,1200,1200
+1339,CUST_074,2026-01-05,Headphones,3,Tanta,Cash,Cancelled,600,1800
+1340,CUST_058,2026-05-03,Headphones,3,Alexandria,Cash,Completed,600,1800
+1341,CUST_108,2026-11-26,Smart Watch,1,Mansoura,Card,Completed,1200,1200
+1342,CUST_017,2026-04-28,Headphones,5,Mansoura,Card,Completed,600,3000
+1343,CUST_102,2026-10-21,Smart Watch,3,Mansoura,Card,Completed,1200,3600
+1344,CUST_007,2026-06-08,Tablet,5,Cairo,Card,Completed,7000,35000
+1345,CUST_046,2026-10-30,Smart Watch,1,Mansoura,Card,Completed,1200,1200
+1346,CUST_013,2026-08-16,Monitor,5,Tanta,Cash,Completed,5000,25000
+1347,CUST_040,2026-08-04,Smart Watch,2,Alexandria,Card,Completed,1200,2400
+1348,CUST_042,2026-07-03,Headphones,4,Giza,Card,Completed,600,2400
+1349,CUST_009,2026-01-15,Keyboard,3,Tanta,Cash,Completed,800,2400
+1350,CUST_050,2026-06-06,Monitor,4,Tanta,Card,Returned,5000,20000
+1351,CUST_027,2026-05-16,Headphones,5,Mansoura,Cash,Completed,600,3000
+1352,CUST_066,2026-09-18,Laptop,3,Cairo,Cash,Completed,15000,45000
+1353,CUST_005,2026-06-06,Laptop,5,Alexandria,Wallet,Completed,15000,75000
+1354,CUST_029,2026-02-16,Keyboard,2,Cairo,Wallet,Completed,800,1600
+1355,CUST_037,2026-11-20,Keyboard,1,Alexandria,Wallet,Completed,800,800
+1356,CUST_038,2026-11-28,Monitor,3,Alexandria,Wallet,Completed,5000,15000
+1357,CUST_083,2026-06-22,Tablet,2,Cairo,Card,Cancelled,7000,14000
+1358,CUST_008,2026-05-10,Keyboard,2,Tanta,Wallet,Completed,800,1600
+1359,CUST_112,2026-04-05,Laptop,3,Alexandria,Cash,Completed,15000,45000
+1360,CUST_109,2026-04-25,Smart Watch,5,Cairo,Card,Completed,1200,6000
+1361,CUST_065,2026-08-31,Headphones,2,Alexandria,Wallet,Completed,600,1200
+1362,CUST_086,2026-10-19,Laptop,4,Giza,Cash,Completed,15000,60000
+1363,CUST_116,2026-10-09,Laptop,2,Tanta,Card,Completed,15000,30000
+1364,CUST_017,2026-10-26,Tablet,5,Mansoura,Card,Cancelled,7000,35000
+1365,CUST_071,2026-10-10,Monitor,5,Alexandria,Wallet,Completed,5000,25000
+1366,CUST_089,2026-03-10,Monitor,4,Giza,Card,Completed,5000,20000
+1367,CUST_045,2026-05-28,USB Cable,2,Mansoura,Cash,Completed,150,300
+1368,CUST_004,2026-01-11,Tablet,5,Mansoura,Card,Cancelled,7000,35000
+1369,CUST_036,2026-09-11,Smart Watch,3,Alexandria,Cash,Completed,1200,3600
+1370,CUST_070,2026-11-26,Monitor,1,Cairo,Card,Completed,5000,5000
+1371,CUST_031,2026-02-07,Headphones,1,Alexandria,Wallet,Completed,600,600
+1372,CUST_019,2026-05-14,Keyboard,1,Giza,Cash,Completed,800,800
+1373,CUST_061,2026-07-19,Tablet,2,Mansoura,Card,Completed,7000,14000
+1374,CUST_108,2026-01-23,Keyboard,4,Alexandria,Card,Completed,800,3200
+1375,CUST_054,2026-10-30,Laptop,5,Cairo,Card,Completed,15000,75000
+1376,CUST_039,2026-10-29,Headphones,3,Alexandria,Cash,Cancelled,600,1800
+1377,CUST_091,2026-08-06,Headphones,3,Tanta,Cash,Completed,600,1800
+1378,CUST_074,2026-05-21,Laptop,2,Cairo,Cash,Completed,15000,30000
+1379,CUST_090,2026-04-14,Tablet,1,Giza,Wallet,Completed,7000,7000
+1380,CUST_019,2026-07-29,Laptop,2,Mansoura,Wallet,Completed,15000,30000
+1381,CUST_039,2026-04-21,Keyboard,4,Alexandria,Cash,Completed,800,3200
+1382,CUST_067,2026-04-14,USB Cable,4,Cairo,Card,Completed,150,600
+1383,CUST_045,2026-11-12,Headphones,5,Tanta,Wallet,Completed,600,3000
+1384,CUST_013,2026-06-20,Phone Case,5,Cairo,Cash,Completed,200,1000
+1385,CUST_114,2026-11-20,Phone Case,4,Tanta,Card,Completed,200,800
+1386,CUST_092,2026-05-13,Keyboard,4,Giza,Wallet,Completed,800,3200
+1387,CUST_058,2026-10-20,Smart Watch,4,Mansoura,Card,Cancelled,1200,4800
+1388,CUST_020,2026-11-24,Monitor,2,Giza,Card,Completed,5000,10000
+1389,CUST_092,2026-05-07,Laptop,4,Alexandria,Card,Completed,15000,60000
+1390,CUST_072,2026-04-16,Laptop,3,Cairo,Card,Completed,15000,45000
+1391,CUST_061,2026-04-02,Smart Watch,1,Tanta,Wallet,Completed,1200,1200
+1392,CUST_105,2026-10-14,Smart Watch,4,Tanta,Wallet,Completed,1200,4800
+1393,CUST_039,2026-02-20,Keyboard,1,Cairo,Wallet,Completed,800,800
+1394,CUST_001,2026-01-29,Keyboard,2,Cairo,Cash,Completed,800,1600
+1395,CUST_003,2026-10-23,Smart Watch,1,Alexandria,Wallet,Completed,1200,1200
+1396,CUST_077,2026-10-24,Headphones,2,Giza,Card,Completed,600,1200
+1397,CUST_092,2026-08-02,Keyboard,3,Tanta,Wallet,Completed,800,2400
+1398,CUST_062,2026-09-24,USB Cable,2,Alexandria,Card,Completed,150,300
+1399,CUST_063,2026-09-14,Keyboard,2,Giza,Cash,Completed,800,1600
+1400,CUST_113,2026-10-29,Laptop,5,Alexandria,Card,Completed,15000,75000
+1401,CUST_025,2026-04-11,Keyboard,4,Tanta,Card,Completed,800,3200
+1402,CUST_056,2026-04-20,Headphones,4,Cairo,Card,Completed,600,2400
+1403,CUST_033,2026-07-01,Smart Watch,3,Cairo,Cash,Returned,1200,3600
+1404,CUST_038,2026-11-09,Laptop,3,Giza,Wallet,Completed,15000,45000
+1405,CUST_117,2026-01-01,Keyboard,4,Mansoura,Wallet,Returned,800,3200
+1406,CUST_006,2026-11-15,Headphones,5,Giza,Cash,Completed,600,3000
+1407,CUST_058,2026-02-24,USB Cable,4,Mansoura,Card,Completed,150,600
+1408,CUST_044,2026-05-29,Keyboard,5,Alexandria,Wallet,Completed,800,4000
+1409,CUST_045,2026-11-05,Headphones,3,Alexandria,Cash,Completed,600,1800
+1410,CUST_032,2026-05-17,USB Cable,1,Tanta,Wallet,Cancelled,150,150
+1411,CUST_045,2026-07-21,Smart Watch,3,Mansoura,Cash,Completed,1200,3600
+1412,CUST_061,2026-11-09,Keyboard,3,Tanta,Card,Completed,800,2400
+1413,CUST_047,2026-04-27,USB Cable,2,Cairo,Wallet,Completed,150,300
+1414,CUST_021,2026-06-03,Laptop,2,Mansoura,Cash,Completed,15000,30000
+1415,CUST_080,2026-10-18,Smart Watch,2,Giza,Wallet,Completed,1200,2400
+1416,CUST_118,2026-03-04,Laptop,2,Cairo,Wallet,Completed,15000,30000
+1417,CUST_085,2026-09-01,Phone Case,5,Cairo,Wallet,Completed,200,1000
+1418,CUST_075,2026-01-25,Tablet,4,Giza,Wallet,Completed,7000,28000
+1419,CUST_101,2026-03-31,Keyboard,1,Cairo,Cash,Completed,800,800
+1420,CUST_036,2026-03-16,USB Cable,3,Mansoura,Card,Completed,150,450
+1421,CUST_099,2026-10-21,Tablet,5,Tanta,Cash,Completed,7000,35000
+1422,CUST_019,2026-07-29,Tablet,1,Cairo,Cash,Returned,7000,7000
+1423,CUST_020,2026-01-17,USB Cable,5,Mansoura,Cash,Completed,150,750
+1424,CUST_057,2026-05-08,Smart Watch,5,Alexandria,Card,Completed,1200,6000
+1425,CUST_018,2026-09-08,Keyboard,3,Mansoura,Wallet,Completed,800,2400
+1426,CUST_047,2026-06-28,Phone Case,4,Tanta,Wallet,Completed,200,800
+1427,CUST_105,2026-07-01,Laptop,2,Mansoura,Wallet,Completed,15000,30000
+1428,CUST_049,2026-06-01,Headphones,4,Giza,Card,Returned,600,2400
+1429,CUST_014,2026-01-25,Laptop,3,Tanta,Wallet,Completed,15000,45000
+1430,CUST_015,2026-06-29,Headphones,3,Alexandria,Card,Returned,600,1800
+1431,CUST_031,2026-07-17,Laptop,3,Giza,Wallet,Completed,15000,45000
+1432,CUST_001,2026-06-10,USB Cable,1,Mansoura,Wallet,Completed,150,150
+1433,CUST_117,2026-06-26,Phone Case,4,Tanta,Cash,Completed,200,800
+1434,CUST_054,2026-10-12,Keyboard,4,Alexandria,Card,Completed,800,3200
+1435,CUST_118,2026-03-04,Headphones,5,Giza,Cash,Completed,600,3000
+1436,CUST_003,2026-05-30,Keyboard,5,Alexandria,Cash,Completed,800,4000
+1437,CUST_016,2026-06-03,Keyboard,5,Mansoura,Cash,Completed,800,4000
+1438,CUST_087,2026-06-05,Keyboard,3,Alexandria,Card,Completed,800,2400
+1439,CUST_057,2026-02-18,Monitor,4,Cairo,Card,Completed,5000,20000
+1440,CUST_075,2026-03-25,Smart Watch,3,Giza,Wallet,Completed,1200,3600
+1441,CUST_012,2026-06-26,Laptop,1,Alexandria,Cash,Completed,15000,15000
+1442,CUST_074,2026-05-28,Keyboard,5,Mansoura,Wallet,Completed,800,4000
+1443,CUST_096,2026-04-28,Laptop,3,Mansoura,Cash,Completed,15000,45000
+1444,CUST_016,2026-03-04,Keyboard,3,Alexandria,Card,Completed,800,2400
+1445,CUST_072,2026-07-08,Headphones,1,Mansoura,Card,Completed,600,600
+1446,CUST_102,2026-02-18,Smart Watch,2,Tanta,Card,Completed,1200,2400
+1447,CUST_076,2026-11-23,Smart Watch,4,Tanta,Cash,Returned,1200,4800
+1448,CUST_024,2026-09-14,USB Cable,2,Tanta,Card,Completed,150,300
+1449,CUST_028,2026-08-12,Monitor,5,Cairo,Cash,Completed,5000,25000
+1450,CUST_117,2026-05-21,USB Cable,3,Alexandria,Wallet,Completed,150,450
+1451,CUST_008,2026-08-03,USB Cable,1,Cairo,Cash,Completed,150,150
+1452,CUST_092,2026-07-30,USB Cable,1,Mansoura,Wallet,Completed,150,150
+1453,CUST_036,2026-11-14,USB Cable,4,Cairo,Cash,Completed,150,600
+1454,CUST_090,2026-02-01,USB Cable,2,Mansoura,Wallet,Completed,150,300
+1455,CUST_008,2026-06-07,Phone Case,4,Mansoura,Card,Completed,200,800
+1456,CUST_058,2026-10-12,Smart Watch,3,Giza,Wallet,Completed,1200,3600
+1457,CUST_060,2026-11-01,USB Cable,4,Tanta,Card,Completed,150,600
+1458,CUST_050,2026-10-13,Keyboard,1,Mansoura,Card,Completed,800,800
+1459,CUST_028,2026-05-24,Smart Watch,1,Giza,Wallet,Cancelled,1200,1200
+1460,CUST_092,2026-01-19,Smart Watch,5,Tanta,Cash,Completed,1200,6000
+1461,CUST_101,2026-01-18,Tablet,5,Mansoura,Cash,Cancelled,7000,35000
+1462,CUST_041,2026-09-14,Phone Case,3,Mansoura,Cash,Completed,200,600
+1463,CUST_100,2026-03-19,USB Cable,2,Cairo,Cash,Completed,150,300
+1464,CUST_064,2026-06-24,Laptop,4,Cairo,Cash,Completed,15000,60000
+1465,CUST_027,2026-07-13,Headphones,3,Tanta,Card,Completed,600,1800
+1466,CUST_118,2026-04-23,Monitor,5,Mansoura,Cash,Completed,5000,25000
+1467,CUST_063,2026-04-24,Keyboard,4,Alexandria,Card,Completed,800,3200
+1468,CUST_017,2026-08-10,Laptop,5,Cairo,Card,Completed,15000,75000
+1469,CUST_073,2026-06-15,Phone Case,4,Tanta,Card,Completed,200,800
+1470,CUST_033,2026-11-15,Headphones,2,Mansoura,Wallet,Completed,600,1200
+1471,CUST_117,2026-05-12,Phone Case,3,Mansoura,Wallet,Completed,200,600
+1472,CUST_084,2026-09-21,Keyboard,4,Alexandria,Card,Completed,800,3200
+1473,CUST_077,2026-02-24,Smart Watch,1,Tanta,Wallet,Completed,1200,1200
+1474,CUST_092,2026-05-11,Headphones,1,Mansoura,Cash,Returned,600,600
+1475,CUST_112,2026-10-15,Smart Watch,4,Cairo,Cash,Cancelled,1200,4800
+1476,CUST_029,2026-09-23,Keyboard,4,Alexandria,Card,Completed,800,3200
+1477,CUST_013,2026-06-11,Laptop,4,Tanta,Cash,Completed,15000,60000
+1478,CUST_046,2026-03-28,Keyboard,1,Alexandria,Card,Completed,800,800
+1479,CUST_035,2026-02-24,Laptop,1,Cairo,Card,Completed,15000,15000
+1480,CUST_006,2026-10-15,Headphones,4,Tanta,Cash,Completed,600,2400
+1481,CUST_082,2026-06-27,Headphones,5,Alexandria,Wallet,Completed,600,3000
+1482,CUST_115,2026-01-08,USB Cable,5,Giza,Cash,Completed,150,750
+1483,CUST_069,2026-11-17,Phone Case,2,Cairo,Cash,Completed,200,400
+1484,CUST_047,2026-11-09,USB Cable,3,Cairo,Card,Completed,150,450
+1485,CUST_025,2026-09-04,Phone Case,5,Cairo,Card,Completed,200,1000
+1486,CUST_066,2026-11-19,USB Cable,1,Giza,Card,Cancelled,150,150
+1487,CUST_010,2026-09-12,Smart Watch,5,Giza,Card,Completed,1200,6000
+1488,CUST_056,2026-11-24,Headphones,2,Mansoura,Wallet,Completed,600,1200
+1489,CUST_030,2026-02-23,Laptop,2,Alexandria,Wallet,Cancelled,15000,30000
+1490,CUST_114,2026-09-06,Phone Case,3,Mansoura,Wallet,Completed,200,600
+1491,CUST_109,2026-08-27,Keyboard,5,Alexandria,Card,Completed,800,4000
+1492,CUST_005,2026-08-17,Phone Case,1,Giza,Card,Completed,200,200
+1493,CUST_119,2026-03-08,Laptop,1,Giza,Card,Completed,15000,15000
+1494,CUST_120,2026-02-20,USB Cable,4,Mansoura,Wallet,Completed,150,600
+1495,CUST_033,2026-04-07,Phone Case,1,Tanta,Card,Completed,200,200
+1496,CUST_118,2026-04-02,Monitor,3,Mansoura,Cash,Returned,5000,15000
+1497,CUST_065,2026-09-21,Smart Watch,3,Alexandria,Cash,Completed,1200,3600
+1498,CUST_018,2026-10-18,Headphones,1,Mansoura,Card,Completed,600,600
+1499,CUST_096,2026-04-06,Laptop,1,Cairo,Cash,Completed,15000,15000
+1500,CUST_111,2026-03-29,Headphones,4,Alexandria,Cash,Completed,600,2400
